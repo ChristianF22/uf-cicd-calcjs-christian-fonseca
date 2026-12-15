@@ -1,0 +1,20 @@
+{
+  "name": "uf-cicd-calcjs-christian",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/ChristianF22/uf-cicd-calcjs-christian-fonseca#readme",
+  "bugs": {
+    "url": "https://github.com/ChristianF22/uf-cicd-calcjs-christian-fonseca/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ChristianF22/uf-cicd-calcjs-christian-fonseca.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
